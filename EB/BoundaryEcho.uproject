@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "Boundary Echo first-person graybox prototype.",
+  "Modules": [
+    {
+      "Name": "BoundaryEcho",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
